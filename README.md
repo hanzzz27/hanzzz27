@@ -3,7 +3,6 @@
 
 📍 Pangkalan Bun, Central Kalimantan, Indonesia  
 🎓 Bachelor of Mechanical Engineering  
-🤖 AI Trainer Candidate @ micro1  
 🌱 Documenting my learning journey — one commit at a time  
 
 ---
